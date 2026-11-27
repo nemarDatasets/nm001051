@@ -1,0 +1,3 @@
+fNIRS reading comprehension dataset (Zenodo 15569252 / 15569253; Akincioglu et al., PLOS ONE 2025, DOI: 10.1371/journal.pone.0326359).
+450 reading-passage trials (S1 to S2) from 15 healthy adults (30 trials each), recorded with a NIRx NIRSport2 at 10.1725 Hz across 20 channels (8 sources, 8 detectors over temporal cortex).
+Each trial is converted to HbO, HbR (in /nirs/data1) and HbT (in /nirs/data2). Optode 3D/2D coordinates and exact channel-to-(S,D) wiring pairs are not tabulated in the source .mat files and are recorded as n/a / logical 8x8 pairing.

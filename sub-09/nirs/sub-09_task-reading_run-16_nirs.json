@@ -1,0 +1,12 @@
+{
+  "TaskName": "reading",
+  "SamplingFrequency": 10.1725,
+  "NIRSChannelCount": 40,
+  "NIRSSourceOptodeCount": 8,
+  "NIRSDetectorOptodeCount": 8,
+  "RecordingDuration": 108.823,
+  "RecordingType": "continuous",
+  "MiscChannelCount": 20,
+  "Manufacturer": "NIRx",
+  "ManufacturersModelName": "NIRSport2"
+}
