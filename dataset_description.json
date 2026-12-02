@@ -9,10 +9,11 @@
   ],
   "SourceDatasets": [
     {
-      "URL": "https://zenodo.org/records/15569253"
+      "URL": "https://zenodo.org/records/15569253",
+      "DOI": "10.5281/zenodo.15569253"
     }
   ],
-  "Version": "1.0.0",
+  "Version": "1.0.1",
   "EthicsApprovals": [
     "The participants were required to sign written informed consent documents before the experimental tests. All participants were volunteers and were not offered financial compensation for participation. The Karadeniz Technical University Faculty of Medicine Scientific Research Ethics Committee approved the data collection process. The recruitment period for this study started on September 13, 2022, and ended on December 12, 2022. (pmc:PMC12286323 (doi:10.1371/journal.pone.0326359))"
   ],

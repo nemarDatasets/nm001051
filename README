@@ -1,3 +1,45 @@
-fNIRS reading comprehension dataset (Zenodo 15569252 / 15569253; Akincioglu et al., PLOS ONE 2025, DOI: 10.1371/journal.pone.0326359).
-450 reading-passage trials (S1 to S2) from 15 healthy adults (30 trials each), recorded with a NIRx NIRSport2 at 10.1725 Hz across 20 channels (8 sources, 8 detectors over temporal cortex).
-Each trial is converted to HbO, HbR (in /nirs/data1) and HbT (in /nirs/data2). Optode 3D/2D coordinates and exact channel-to-(S,D) wiring pairs are not tabulated in the source .mat files and are recorded as n/a / logical 8x8 pairing.
+# fNIRS Reading Datas: FNIRS BIDS Dataset
+
+## What this dataset is
+
+Temporal-cortex functional near-infrared spectroscopy (fNIRS) hemoglobin recordings from 15 healthy adults (`sub-01` through `sub-15`) performing an English reading-comprehension task (30 reading-passage trials per participant, 450 trials total), released on Zenodo (record 15569253, `doi:10.5281/zenodo.15569253`; concept DOI `10.5281/zenodo.15569252`) with Akıncıoğlu & Aydemir (2025, *PLOS ONE*, doi:10.1371/journal.pone.0326359).
+
+Data were acquired with a NIRx NIRSport2 system at 10.1725 Hz across 20 measurement channels (8 sources, 8 detectors over temporal cortex) and released as preprocessed oxygenated (`HbO`), deoxygenated (`HbR`), and total hemoglobin (`HbT`) time series labeled by comprehension outcome (`understood` / `not_understood`).
+
+## Source and license
+
+- Source record: https://zenodo.org/records/15569253 (`doi:10.5281/zenodo.15569253`; concept DOI `10.5281/zenodo.15569252`)
+- License on the source record: CC-BY-4.0 (Creative Commons Attribution 4.0 International)
+- Primary publication: Akıncıoğlu U, Aydemir Ö. *An ICEEMDAN and SAX-based method for determining English reading comprehension status using functional near-infrared spectroscopy signals.* PLOS ONE (2025), https://doi.org/10.1371/journal.pone.0326359 (PMC12286323)
+
+## Contents
+
+- Participants: 15 healthy adults (`sub-01` through `sub-15`; `participants.tsv` lists `participant_id`).
+- Recordings: 450 SNIRF recordings (`nirs/`, 30 trials per participant, `task-reading`, `run-01`..`run-30`), totaling 5.845 h (11.01-123.08 s per trial).
+- Device and sampling: NIRx NIRSport2, 10.1725 Hz.
+- Channels and optodes: 40 primary channels in `/nirs/data1` (`20 HbO` + `20 HbR`; typed `NIRSCWHBO` / `NIRSCWHBR`, plus `HbT` in `/nirs/data2` / `MISC`; 8 sources, 8 detectors; `wavelength_nominal` = `n/a`, `units` = `n/a`, `status` = `good`).
+- Events: 450 `*_events.tsv` files labeling reading-passage comprehension status (`understood`, `not_understood`).
+
+## Conversion
+
+The 450 reading-passage trials (S1 to S2) from the source Zenodo `.mat` files (`doi:10.5281/zenodo.15569253`) were converted without altering the signal values into BIDS-NIRS SNIRF format (`sub-*/nirs/`), storing `HbO` and `HbR` in `/nirs/data1` and `HbT` in `/nirs/data2`, with comprehension outcome labels written to `*_events.tsv`.
+
+## Known limitations
+
+- Signal representation: the source Zenodo release contains hemoglobin concentration time series (`HbO`, `HbR`, `HbT`) rather than raw optical intensities; physical units are not stated (`units` = `n/a`), and `DatasetType` is kept as `raw` for BIDS-NIRS compatibility with the initial deposit.
+- Optode 3-D/2-D coordinates and exact channel-to-(source, detector) wiring pairs are not tabulated in the source `.mat` files and are recorded as `n/a` / logical 8x8 pairing (`NIRSCoordinateSystem`: `Other`, `NIRSCoordinateUnits`: `n/a`).
+- `participants.tsv` lists `participant_id` only; cohort details are reported in the published article (doi:10.1371/journal.pone.0326359).
+
+## Ethics
+
+> The participants were required to sign written informed consent documents before the experimental tests. All participants were volunteers and were not offered financial compensation for participation. The Karadeniz Technical University Faculty of Medicine Scientific Research Ethics Committee approved the data collection process. The recruitment period for this study started on September 13, 2022, and ended on December 12, 2022.
+
+Source: Akıncıoğlu & Aydemir (2025), *PLOS ONE*, https://doi.org/10.1371/journal.pone.0326359 (Europe PMC PMC12286323).
+
+## Citation and contact
+
+Ural Akıncıoğlu, Onder Aydemir. "fNIRS Reading Datas". Zenodo, https://zenodo.org/records/15569253 (`doi:10.5281/zenodo.15569253`), and *PLOS ONE* (2025), https://doi.org/10.1371/journal.pone.0326359.
+
+## At a glance
+
+- 15 participant(s); 450 SNIRF recording(s); 40 channels (20 HbO + 20 HbR, plus HbT; 8 sources, 8 detectors); device (sidecar): NIRx NIRSport2; sampling 10.1725 Hz; 5.845 h total; task(s): reading (conversion is signal-identical; details in Conversion above).

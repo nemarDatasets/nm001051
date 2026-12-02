@@ -1,1 +1,7 @@
-1.0.0 2026-11-27 Initial BIDS conversion from Zenodo 15569252 (.mat to SNIRF).
+1.0.1 2026-12-02
+  - Pinned bare DOI 10.5281/zenodo.15569253 in dataset_description.json SourceDatasets.
+  - Rewrote README into standard factual BIDS format with matching H1, overview, contents, conversion, known limitations, and verified ethics.
+  - Reformatted CHANGES into standard BIDS multi-line format and bumped Version to 1.0.1 (was 1.0.0).
+
+1.0.0 2026-11-27
+  - Initial BIDS conversion from Zenodo 15569252 / 15569253 (.mat to SNIRF).
