@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "fNIRS Reading Datas: FNIRS BIDS Dataset",
+  "description": "Temporal-cortex functional near-infrared spectroscopy (fNIRS) recordings from 15 healthy adults performing an English reading-comprehension task, with 30 reading-passage trials per participant (450 trials in total). The data are preprocessed oxygenated, deoxygenated, and total hemoglobin time series across 20 channels, labeled by comprehension outcome (understood or not understood). They are converted to BIDS/SNIRF format from a Zenodo release.",
+  "methods_description": "Data were acquired with a NIRx NIRSport2 system at 10.1725 Hz using 8 sources and 8 detectors over temporal cortex, giving 20 measurement channels. Participants read English passages, and each trial was labeled by comprehension status. The source .mat files, containing HbO, HbR and HbT time series, were converted to SNIRF without altering signal values.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "AKINCIOĞLU, Ural": {
       "orcid": "0000-0001-9875-510X"
@@ -9,6 +14,28 @@
       "orcid": "0000-0002-1177-8518"
     }
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "reading comprehension"
+    },
+    {
+      "term": "temporal cortex"
+    },
+    {
+      "term": "hemoglobin"
+    },
+    {
+      "term": "SNIRF"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.1371/journal.pone.0326359",
@@ -28,17 +55,19 @@
     {
       "identifier": "10.5281/zenodo.15569252",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.5281/zenodo.15569253",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
     }
   ],
-  "title": "fNIRS Reading Datas: FNIRS BIDS Dataset",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
     "187 MB (451 files)"
   ],
@@ -48,24 +77,5 @@
     ".tsv",
     ".yml"
   ],
-  "description": "A functional near-infrared spectroscopy (fNIRS) dataset of English reading comprehension in 15 healthy adults, each completing 30 reading-passage trials (450 trials in total). Signals were recorded over the temporal cortex with 20 channels (8 sources, 8 detectors). Each trial is provided as HbO, HbR and HbT concentration changes, organized in BIDS format.",
-  "methods_description": "Data were recorded with a NIRx NIRSport2 system at 10.1725 Hz across 20 channels (8 sources and 8 detectors over temporal cortex). Each trial was converted to HbO and HbR (stored in /nirs/data1) and HbT (stored in /nirs/data2). Participants gave written informed consent, and the study was approved by the Karadeniz Technical University Faculty of Medicine Scientific Research Ethics Committee.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "near-infrared spectroscopy"
-    },
-    {
-      "term": "reading comprehension"
-    },
-    {
-      "term": "temporal cortex"
-    },
-    {
-      "term": "hemodynamic response"
-    }
-  ],
-  "source_hash": "1ec5914a8286787689b56420aac2d6f557f9b54dcc401d0f094cb7a7ea1553c5"
+  "source_hash": "c56b8ae83be8c29ad41f2ad73297070ed65bbb19400b065ad72813b0ccc3f5ee"
 }
