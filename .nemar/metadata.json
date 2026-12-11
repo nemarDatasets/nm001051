@@ -1,11 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "fNIRS Reading Datas: FNIRS BIDS Dataset",
-  "description": "Temporal-cortex functional near-infrared spectroscopy (fNIRS) recordings from 15 healthy adults performing an English reading-comprehension task, with 30 reading-passage trials per participant (450 trials in total). The data are preprocessed oxygenated, deoxygenated, and total hemoglobin time series across 20 channels, labeled by comprehension outcome (understood or not understood). They are converted to BIDS/SNIRF format from a Zenodo release.",
-  "methods_description": "Data were acquired with a NIRx NIRSport2 system at 10.1725 Hz using 8 sources and 8 detectors over temporal cortex, giving 20 measurement channels. Participants read English passages, and each trial was labeled by comprehension status. The source .mat files, containing HbO, HbR and HbT time series, were converted to SNIRF without altering signal values.",
+  "title": "fNIRS Reading Datas: hemoglobin concentration time series",
+  "description": "Preprocessed temporal-cortex functional near-infrared spectroscopy (fNIRS) hemoglobin concentration time series (HbO, HbR, and HbT; not raw optical intensity; physical units unstated upstream and recorded as n/a) from 15 healthy adults performing an English reading-comprehension task (30 trials per participant, 450 trials total, 5.845 hours), converted to BIDS-NIRS derivative SNIRF format from the Zenodo v1 release 'fNIRS Reading Datas' (10.5281/zenodo.15569253).",
+  "methods_description": "Data were acquired with a NIRx NIRSport2 system at 10.1725 Hz using 8 sources and 8 detectors over temporal cortex (20 measurement channels). Participants read English passages, with each trial labeled by comprehension outcome (understood or not_understood). The upstream Zenodo v1 .mat files distribute preprocessed HbO, HbR, and HbT hemoglobin concentration time series without raw optical intensities or stated physical units; sample arrays were preserved in BIDS-NIRS SNIRF containers (DatasetType: derivative).",
   "license": "CC-BY-4.0",
-  "dataset_type": "raw",
+  "dataset_type": "derivative",
   "authors": {
     "AKINCIOĞLU, Ural": {
       "orcid": "0000-0001-9875-510X"
@@ -51,11 +51,6 @@
       "identifier": "https://nemar.org/dataset/nm001051",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "10.5281/zenodo.15569252",
-      "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
     },
     {
       "identifier": "10.5281/zenodo.15569253",

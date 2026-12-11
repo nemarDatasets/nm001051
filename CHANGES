@@ -1,3 +1,8 @@
+1.0.2 2026-12-11
+  - Metadata revision answering NEMAR review UID 223124: removed converter suffix ': FNIRS BIDS Dataset' and anchored Name to the published Zenodo v1 source title 'fNIRS Reading Datas' ('fNIRS Reading Datas: hemoglobin concentration time series', >=25 chars for NEMAR's 25-character minimum while citing 'fNIRS Reading Datas' verbatim), retaining exact Zenodo v1 DOI 10.5281/zenodo.15569253 (Version '1', CC-BY-4.0).
+  - Reconciled DatasetType from 'raw' to 'derivative' in dataset_description.json and .nemar/metadata.json, added GeneratedBy, and made explicit in README and metadata that the converted files contain preprocessed hemoglobin concentration time series (HbO, HbR, HbT) rather than raw optical intensity, with physical units left as 'n/a' (not invented).
+  - Added .gitattributes keeping JSON, TSV, HTML and Markdown/text metadata files in regular Git. No SNIRF recordings changed.
+
 1.0.1 2026-12-02
   - Pinned bare DOI 10.5281/zenodo.15569253 in dataset_description.json SourceDatasets.
   - Rewrote README into standard factual BIDS format with matching H1, overview, contents, conversion, known limitations, and verified ethics.
