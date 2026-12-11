@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS Reading Datas: hemoglobin concentration time series",
-  "description": "Preprocessed temporal-cortex functional near-infrared spectroscopy (fNIRS) hemoglobin concentration time series (HbO, HbR, and HbT; not raw optical intensity; physical units unstated upstream and recorded as n/a) from 15 healthy adults performing an English reading-comprehension task (30 trials per participant, 450 trials total, 5.845 hours), converted to BIDS-NIRS derivative SNIRF format from the Zenodo v1 release 'fNIRS Reading Datas' (10.5281/zenodo.15569253).",
-  "methods_description": "Data were acquired with a NIRx NIRSport2 system at 10.1725 Hz using 8 sources and 8 detectors over temporal cortex (20 measurement channels). Participants read English passages, with each trial labeled by comprehension outcome (understood or not_understood). The upstream Zenodo v1 .mat files distribute preprocessed HbO, HbR, and HbT hemoglobin concentration time series without raw optical intensities or stated physical units; sample arrays were preserved in BIDS-NIRS SNIRF containers (DatasetType: derivative).",
+  "description": "A BIDS-NIRS derivative dataset of preprocessed functional near-infrared spectroscopy hemoglobin concentration time series (HbO, HbR, HbT) from 15 healthy adults performing an English reading-comprehension task over temporal cortex. It contains 450 trials, 30 per participant, labeled by comprehension outcome (understood or not understood). The data were converted from a Zenodo deposit and contain no raw optical intensity.",
+  "methods_description": "Data were recorded with a NIRx NIRSport2 system at 10.1725 Hz using 20 channels (8 sources, 8 detectors) over temporal cortex while participants read English passages. Each of 30 trials per participant was labeled by comprehension status. Preprocessed HbO, HbR and HbT time series from the upstream .mat files were converted to SNIRF containers with events files.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -27,10 +27,10 @@
       "term": "reading comprehension"
     },
     {
-      "term": "temporal cortex"
+      "term": "hemoglobin concentration"
     },
     {
-      "term": "hemoglobin"
+      "term": "temporal cortex"
     },
     {
       "term": "SNIRF"
@@ -72,5 +72,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "c56b8ae83be8c29ad41f2ad73297070ed65bbb19400b065ad72813b0ccc3f5ee"
+  "source_hash": "988e7ad06708d2ada831aecf1e386072c35dc78b99280f74fb6c3a8057e02c8c"
 }
