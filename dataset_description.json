@@ -4,7 +4,7 @@
   "DatasetType": "derivative",
   "License": "CC-BY-4.0",
   "Authors": [
-    "AKINCIOĞLU, Ural",
+    "AKINCIO\u011eLU, Ural",
     "Aydemir, Onder"
   ],
   "SourceDatasets": [
@@ -14,7 +14,7 @@
       "Version": "1"
     }
   ],
-  "Version": "1.0.2",
+  "Version": "1.0.3",
   "EthicsApprovals": [
     "The participants were required to sign written informed consent documents before the experimental tests. All participants were volunteers and were not offered financial compensation for participation. The Karadeniz Technical University Faculty of Medicine Scientific Research Ethics Committee approved the data collection process. The recruitment period for this study started on September 13, 2022, and ended on December 12, 2022."
   ],
@@ -23,7 +23,7 @@
     "https://doi.org/10.5281/zenodo.15569253",
     "https://doi.org/10.1371/journal.pone.0326359"
   ],
-  "HowToAcknowledge": "Please cite Akıncıoğlu, U., & Aydemir, Ö. (2025). \"fNIRS Reading Datas\" (Version 1). Zenodo. https://doi.org/10.5281/zenodo.15569253, and Akıncıoğlu, U., & Aydemir, Ö. (2025), PLOS ONE, https://doi.org/10.1371/journal.pone.0326359.",
+  "HowToAcknowledge": "Please cite Ak\u0131nc\u0131o\u011flu, U., & Aydemir, \u00d6. (2025). \"fNIRS Reading Datas\" (Version 1). Zenodo. https://doi.org/10.5281/zenodo.15569253, and Ak\u0131nc\u0131o\u011flu, U., & Aydemir, \u00d6. (2025), PLOS ONE, https://doi.org/10.1371/journal.pone.0326359.",
   "GeneratedBy": [
     {
       "Name": "BIDS-NIRS SNIRF conversion",
