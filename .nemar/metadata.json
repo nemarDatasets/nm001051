@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS Reading Datas: hemoglobin concentration time series",
-  "description": "A BIDS-NIRS derivative conversion of preprocessed hemoglobin concentration time series (HbO, HbR, HbT) recorded with functional near-infrared spectroscopy over the temporal cortex of 15 healthy adults. Participants performed an English reading-comprehension task with 30 passage trials each (450 trials, about 5.8 hours). Trials are labeled by comprehension outcome (understood or not understood). The data are derived from the Zenodo release accompanying the authors' PLOS ONE study.",
-  "methods_description": "Data were acquired with a NIRx NIRSport2 system at 10.1725 Hz using 20 channels (8 sources, 8 detectors) over the temporal cortex while participants read English passages. The upstream preprocessed HbO, HbR and HbT time series were converted from .mat files into BIDS-NIRS SNIRF containers, with comprehension outcomes written to events files. No raw optical intensity or physical units are provided.",
+  "description": "Preprocessed fNIRS hemoglobin concentration time series (HbO, HbR, HbT) from 15 healthy adults performing an English reading-comprehension task, with 30 passage trials per participant (450 trials, about 5.8 hours). Data were recorded over temporal cortex with a NIRx NIRSport2 system and converted into BIDS-NIRS SNIRF derivative files. Trials are labeled by comprehension outcome (understood or not understood).",
+  "methods_description": "Recordings used a NIRx NIRSport2 at 10.1725 Hz with 8 sources and 8 detectors forming 20 channels over temporal cortex. Participants read English passages and comprehension status was recorded per trial. The upstream Zenodo .mat files contain preprocessed HbO, HbR and HbT time series, which were converted to SNIRF without raw optical intensities.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -64,7 +64,7 @@
     "nirs"
   ],
   "sizes": [
-    "187 MB (451 files)"
+    "373 MB (901 files)"
   ],
   "formats": [
     ".json",
@@ -72,5 +72,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "22cc876cdb7535948134abaa6acb73e1709c6707b48f3a35691c13d53ceb677e"
+  "source_hash": "ceea3193b461b16cf6136ea436a5d370194a9c21eead44e51acc33b5c96cff24"
 }
