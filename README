@@ -16,11 +16,25 @@ The deposit contains temporal-cortex fNIRS preprocessed hemoglobin concentration
 
 ## Contents
 
-- Participants: 15 healthy adults (`sub-01` through `sub-15`; `participants.tsv` lists `participant_id`).
-- Recordings: 450 BIDS-NIRS SNIRF derivative recordings (`sub-*/nirs/`, 30 trials per participant, `task-reading`, `run-01`..`run-30`), totaling 5.845 hours (11.01–123.08 s per trial).
+- Participants: exactly 15 healthy adults (`sub-01` through `sub-15`; `participants.tsv` lists `participant_id`).
+- Recordings: exactly 450 BIDS-NIRS SNIRF derivative recordings (`sub-*/nirs/`, 30 trials per participant, `task-reading`, `run-01`..`run-30`), totaling 5.845 hours (11.01–123.08 s per trial).
 - Device and sampling: NIRx NIRSport2, 10.1725 Hz.
-- Channels and signal type: Preprocessed hemoglobin concentration time series only (no raw optical intensity in the upstream source). Each SNIRF container stores 40 channels in `/nirs/data1` (`20 HbO` typed `NIRSCWHBO` + `20 HbR` typed `NIRSCWHBR`) and `20 HbT` channels in `/nirs/data2` (typed `MISC` in `*_channels.tsv`); 8 logical sources, 8 logical detectors; `wavelength_nominal` = `n/a`; `units` = `n/a` (not stated upstream; no units invented); `status` = `good`.
+- Channels and signal type: Each recording has 60 channels: 40 NIRS channels (`20 HbO` typed `NIRSCWHBO` + `20 HbR` typed `NIRSCWHBR`) and `20 HbT` channels typed `MISC` in `*_channels.tsv`. All 450 `*_channels.tsv` files use neutral names `ch01`..`ch20` within each of the `hbo`, `hbr`, and `hbt` blocks, and record `source` and `detector` as `n/a` in every row. All 450 SNIRF files record `sourceIndex` and `detectorIndex` as `0` (unknown) in every measurement list. Physical channel-to-(source, detector) wiring pairs are not tabulated in the source `.mat` files; the logical probe labels remain S1..S8 and D1..D8.
+- Signal units and status: Preprocessed hemoglobin concentration time series only (no raw optical intensity in the upstream source); `wavelength_nominal` = `n/a`; `units` = `n/a` (not stated upstream; no units invented); `status` = `good`.
 - Events: 450 `*_events.tsv` files labeling reading-passage comprehension status (`understood`, `not_understood`).
+
+## Directory layout
+
+```text
+dataset_description.json
+participants.tsv
+README
+CHANGES
+LICENSE
+sub-01/nirs/ ... sub-15/nirs/
+```
+
+The 15 subject directories contain the 450 recordings and their BIDS-NIRS sidecars. There are no `derivatives/`, `sourcedata/`, or `code/` directories in this dataset.
 
 ## Conversion and DatasetType reconciliation
 
@@ -28,8 +42,8 @@ The 450 reading-passage trials from the source Zenodo Version 1 `.mat` files (`h
 
 ## Known limitations
 
-- Signal representation and units: the upstream Zenodo release provides preprocessed hemoglobin concentration time series (`HbO`, `HbR`, `HbT`) rather than raw optical-intensity data, and does not state physical units (`units` = `n/a`). Because the SNIRF files store hemoglobin time series with 0 optical wavelengths, MNE-Python `read_raw_snirf` (which requires >=2 optical wavelengths for continuous-wave amplitude SNIRF) cannot load them for `derivatives/neuralreport/`.
-- Optode 3-D/2-D coordinates and exact channel-to-(source, detector) physical wiring pairs are not tabulated in the source `.mat` files and are recorded as `n/a` / logical 8x8 pairing (`NIRSCoordinateSystem`: `Other`, `NIRSCoordinateUnits`: `n/a`).
+- Signal representation and units: the upstream Zenodo release provides preprocessed hemoglobin concentration time series (`HbO`, `HbR`, `HbT`) rather than raw optical-intensity data, and does not state physical units (`units` = `n/a`). Because the SNIRF files store hemoglobin time series with 0 optical wavelengths, MNE-Python `read_raw_snirf` (which requires >=2 optical wavelengths for continuous-wave amplitude SNIRF) cannot load them as continuous-wave optical-amplitude data.
+- Channel wiring: exact channel-to-(source, detector) physical wiring pairs are not tabulated in the source `.mat` files. Accordingly, all 450 `*_channels.tsv` files use neutral names `ch01`..`ch20` for each signal type and set `source` and `detector` to `n/a`; all 450 SNIRF files set `sourceIndex` and `detectorIndex` to `0` (unknown). The probe retains the eight logical source labels S1..S8 and detector labels D1..D8, consistent with the optodes metadata (`NIRSCoordinateSystem`: `Other`, `NIRSCoordinateUnits`: `n/a`).
 - `participants.tsv` lists `participant_id` only; cohort summary statistics are reported in the published article (`https://doi.org/10.1371/journal.pone.0326359`).
 
 ## Ethics

@@ -1,15 +1,20 @@
-1.0.3 2026-12-15
+1.0.4	2026-12-20
+  - Set `source` and `detector` to `n/a` in all 450 `*_channels.tsv` files and replaced unverified pair-based names with neutral `ch01`..`ch20` names for each HbO, HbR, and HbT block.
+  - Set `sourceIndex` and `detectorIndex` to `0` in every measurement list under `/nirs/data1` and `/nirs/data2` in all 450 SNIRF files, leaving the eight source and detector probe labels intact.
+  - Updated README documentation, dataset version, and the official NEMAR CC-BY-4.0 license.
+
+1.0.3	2026-12-15
   - Bumped version and updated CHANGES date to 2026-12-15.
 
-1.0.2 2026-12-11
-  - Metadata revision answering NEMAR review UID 223124: removed converter suffix ': FNIRS BIDS Dataset' and anchored Name to the published Zenodo v1 source title 'fNIRS Reading Datas' ('fNIRS Reading Datas: hemoglobin concentration time series', >=25 chars for NEMAR's 25-character minimum while citing 'fNIRS Reading Datas' verbatim), retaining exact Zenodo v1 DOI 10.5281/zenodo.15569253 (Version '1', CC-BY-4.0).
+1.0.2	2026-12-11
+  - Metadata revision: removed converter suffix ': FNIRS BIDS Dataset' and anchored Name to the published Zenodo v1 source title 'fNIRS Reading Datas' ('fNIRS Reading Datas: hemoglobin concentration time series', >=25 chars for NEMAR's 25-character minimum while citing 'fNIRS Reading Datas' verbatim), retaining exact Zenodo v1 DOI 10.5281/zenodo.15569253 (Version '1', CC-BY-4.0).
   - Reconciled DatasetType from 'raw' to 'derivative' in dataset_description.json and .nemar/metadata.json, added GeneratedBy, and made explicit in README and metadata that the converted files contain preprocessed hemoglobin concentration time series (HbO, HbR, HbT) rather than raw optical intensity, with physical units left as 'n/a' (not invented).
   - Added .gitattributes keeping JSON, TSV, HTML and Markdown/text metadata files in regular Git. No SNIRF recordings changed.
 
-1.0.1 2026-12-02
+1.0.1	2026-12-02
   - Pinned bare DOI 10.5281/zenodo.15569253 in dataset_description.json SourceDatasets.
   - Rewrote README into standard factual BIDS format with matching H1, overview, contents, conversion, known limitations, and verified ethics.
   - Reformatted CHANGES into standard BIDS multi-line format and bumped Version to 1.0.1 (was 1.0.0).
 
-1.0.0 2026-11-27
+1.0.0	2026-11-27
   - Initial BIDS conversion from Zenodo 15569252 / 15569253 (.mat to SNIRF).
