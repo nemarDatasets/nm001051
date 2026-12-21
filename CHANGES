@@ -1,3 +1,6 @@
+1.0.5	2026-12-21
+  - Stated both the exact 10.1725 Hz sampling rate and its two-decimal rounded 10.17 Hz value in README and aligned the directory layout listing.
+
 1.0.4	2026-12-20
   - Set `source` and `detector` to `n/a` in all 450 `*_channels.tsv` files and replaced unverified pair-based names with neutral `ch01`..`ch20` names for each HbO, HbR, and HbT block.
   - Set `sourceIndex` and `detectorIndex` to `0` in every measurement list under `/nirs/data1` and `/nirs/data2` in all 450 SNIRF files, leaving the eight source and detector probe labels intact.

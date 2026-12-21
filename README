@@ -18,7 +18,7 @@ The deposit contains temporal-cortex fNIRS preprocessed hemoglobin concentration
 
 - Participants: exactly 15 healthy adults (`sub-01` through `sub-15`; `participants.tsv` lists `participant_id`).
 - Recordings: exactly 450 BIDS-NIRS SNIRF derivative recordings (`sub-*/nirs/`, 30 trials per participant, `task-reading`, `run-01`..`run-30`), totaling 5.845 hours (11.01–123.08 s per trial).
-- Device and sampling: NIRx NIRSport2, 10.1725 Hz.
+- Device and sampling: NIRx NIRSport2, 10.1725 Hz (10.17 Hz rounded).
 - Channels and signal type: Each recording has 60 channels: 40 NIRS channels (`20 HbO` typed `NIRSCWHBO` + `20 HbR` typed `NIRSCWHBR`) and `20 HbT` channels typed `MISC` in `*_channels.tsv`. All 450 `*_channels.tsv` files use neutral names `ch01`..`ch20` within each of the `hbo`, `hbr`, and `hbt` blocks, and record `source` and `detector` as `n/a` in every row. All 450 SNIRF files record `sourceIndex` and `detectorIndex` as `0` (unknown) in every measurement list. Physical channel-to-(source, detector) wiring pairs are not tabulated in the source `.mat` files; the logical probe labels remain S1..S8 and D1..D8.
 - Signal units and status: Preprocessed hemoglobin concentration time series only (no raw optical intensity in the upstream source); `wavelength_nominal` = `n/a`; `units` = `n/a` (not stated upstream; no units invented); `status` = `good`.
 - Events: 450 `*_events.tsv` files labeling reading-passage comprehension status (`understood`, `not_understood`).
@@ -31,6 +31,9 @@ participants.tsv
 README
 CHANGES
 LICENSE
+.gitattributes
+.github/
+.nemar/metadata.json
 sub-01/nirs/ ... sub-15/nirs/
 ```
 
@@ -58,4 +61,4 @@ AKINCIOĞLU, Ural, & Aydemir, Onder (2025). "fNIRS Reading Datas" (Version 1). Z
 
 ## At a glance
 
-- 15 participants; 450 BIDS-NIRS SNIRF derivative recordings (`DatasetType`: `derivative`); preprocessed hemoglobin concentration time series (`20 HbO` + `20 HbR` + `20 HbT`, physical `units` = `n/a` as unstated upstream; not raw optical intensity); NIRx NIRSport2 at 10.1725 Hz; 5.845 hours total; task: `reading`.
+- 15 participants; 450 BIDS-NIRS SNIRF derivative recordings (`DatasetType`: `derivative`); preprocessed hemoglobin concentration time series (`20 HbO` + `20 HbR` + `20 HbT`, physical `units` = `n/a` as unstated upstream; not raw optical intensity); NIRx NIRSport2 at 10.1725 Hz (10.17 Hz rounded); 5.845 hours total; task: `reading`.
