@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS Reading Datas: hemoglobin concentration time series",
-  "description": "Preprocessed fNIRS hemoglobin concentration time series (HbO, HbR, HbT) from 15 healthy adults performing an English reading-comprehension task, with 30 passage trials per participant (450 trials, about 5.8 hours). Data were recorded over temporal cortex with a NIRx NIRSport2 system and converted into BIDS-NIRS SNIRF derivative files. Trials are labeled by comprehension outcome (understood or not understood).",
-  "methods_description": "Recordings used a NIRx NIRSport2 at 10.1725 Hz with 8 sources and 8 detectors forming 20 channels over temporal cortex. Participants read English passages and comprehension status was recorded per trial. The upstream Zenodo .mat files contain preprocessed HbO, HbR and HbT time series, which were converted to SNIRF without raw optical intensities.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) dataset of preprocessed oxygenated, deoxygenated, and total hemoglobin concentration time series from 15 healthy adults performing an English reading-comprehension task. It comprises 450 reading-passage trials (30 per participant) recorded over temporal cortex with a NIRx NIRSport2 system, labeled by comprehension outcome (understood / not understood). The data are a BIDS-NIRS SNIRF conversion of the Zenodo release and contain no raw optical intensity.",
+  "methods_description": "Recordings were acquired with a NIRx NIRSport2 at 10.1725 Hz using 8 sources and 8 detectors over temporal cortex (20 measurement channels). Participants read English passages (30 trials each) and comprehension status was recorded per trial. Preprocessed HbO, HbR, and HbT time series were converted from Zenodo .mat files into BIDS-NIRS SNIRF containers.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -19,11 +19,6 @@
       "term": "fNIRS"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
       "term": "reading comprehension"
     },
     {
@@ -31,6 +26,11 @@
     },
     {
       "term": "temporal cortex"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
       "term": "SNIRF"
@@ -72,5 +72,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "ceea3193b461b16cf6136ea436a5d370194a9c21eead44e51acc33b5c96cff24"
+  "source_hash": "7d87ed36ae3d768401b6f770fdec43ec670380f938c14fcb1d4e98c9a1b7fabf"
 }
