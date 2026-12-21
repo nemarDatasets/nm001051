@@ -34,7 +34,7 @@ LICENSE
 sub-01/nirs/ ... sub-15/nirs/
 ```
 
-The 15 subject directories contain the 450 recordings and their BIDS-NIRS sidecars. There are no `derivatives/`, `sourcedata/`, or `code/` directories in this dataset.
+The 15 subject directories contain the 450 recordings and their BIDS-NIRS sidecars. No processing-script directory or derivative output directory is bundled with this dataset.
 
 ## Conversion and DatasetType reconciliation
 
