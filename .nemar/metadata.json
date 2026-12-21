@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS Reading Datas: hemoglobin concentration time series",
-  "description": "Functional near-infrared spectroscopy (fNIRS) dataset of preprocessed oxygenated, deoxygenated, and total hemoglobin concentration time series from 15 healthy adults performing an English reading-comprehension task. It comprises 450 reading-passage trials (30 per participant) recorded over temporal cortex with a NIRx NIRSport2 system, labeled by comprehension outcome (understood / not understood). The data are a BIDS-NIRS SNIRF conversion of the Zenodo release and contain no raw optical intensity.",
-  "methods_description": "Recordings were acquired with a NIRx NIRSport2 at 10.1725 Hz using 8 sources and 8 detectors over temporal cortex (20 measurement channels). Participants read English passages (30 trials each) and comprehension status was recorded per trial. Preprocessed HbO, HbR, and HbT time series were converted from Zenodo .mat files into BIDS-NIRS SNIRF containers.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) dataset of preprocessed hemoglobin concentration time series (HbO, HbR, HbT) from 15 healthy adults performing an English reading-comprehension task. It contains 450 trials (30 per participant, about 5.8 hours in total) recorded over the temporal cortex with 20 channels, labeled by comprehension outcome (understood or not understood). The data were converted from a Zenodo release into BIDS-NIRS SNIRF derivative files.",
+  "methods_description": "Recordings were acquired with a NIRx NIRSport2 system at 10.1725 Hz using 8 sources and 8 detectors over the temporal cortex (20 measurement channels). Participants read English passages (30 trials each), and each trial was labeled by comprehension outcome. The upstream release provides only preprocessed HbO, HbR and HbT concentration time series, with no raw optical intensity.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -68,9 +68,10 @@
   ],
   "formats": [
     ".json",
+    ".md",
     ".snirf",
     ".tsv",
     ".yml"
   ],
-  "source_hash": "7d87ed36ae3d768401b6f770fdec43ec670380f938c14fcb1d4e98c9a1b7fabf"
+  "source_hash": "c21d766f303b0332f6f6188b1b3f63e4d5349a9506fe72ec7f52a76a855e18da"
 }
